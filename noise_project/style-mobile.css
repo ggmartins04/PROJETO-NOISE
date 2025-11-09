@@ -1,0 +1,125 @@
+/* MOBILE SPECIFIC STYLES */
+@import url('https://fonts.cdnfonts.com/css/neue-machina');
+
+:root{
+  --text-light: #e5e5e5;
+  --metallic: #bfbfbf;
+  --metallic-dark: #9f9f9f;
+  --green-neo: #00ff88;
+  --dark-1: #0f0f0f;
+  --dark-2: #1a1a1a;
+}
+
+/* Base adjustments for mobile */
+body {
+  font-size: 14px;
+  overflow-x: hidden;
+}
+
+/* Header centered */
+.header {
+  position: relative !important;
+  top: 20px;
+  left: 0 !important;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Logo and title smaller */
+.noise-title {
+  width: 180px;
+}
+
+/* Main section stacked vertically */
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 20px 10px;
+  height: auto;
+}
+
+/* Left image adjustments */
+.left {
+  width: 90%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.noise-img {
+  width: 80%;
+  max-width: 300px;
+  transform: translateX(0); /* remove right shift */
+}
+
+/* Right menu adjustments */
+.right {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.menu {
+  width: 90%;
+  max-width: 320px;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Buttons smaller and touch-friendly */
+.btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  gap: 10px;
+}
+
+/* Status panel adjustments */
+.status-panel {
+  top: auto !important;
+  bottom: 20px !important;
+  right: 50%;
+  transform: translateX(50%);
+  width: 90%;
+  max-width: 280px;
+  font-size: 12px;
+  padding: 10px 14px;
+}
+
+/* Footer adjustments */
+.footer {
+  bottom: 15px;
+}
+.logo-img {
+  width: 60px;
+}
+
+/* Battery bars smaller */
+.battery .bars {
+  height: 12px;
+}
+.battery .bars span {
+  width: 4px;
+  height: 8px;
+}
+
+/* Reduce drop shadows for performance */
+.noise-img, .noise-title, .logo-img {
+  filter: drop-shadow(0 8px 16px rgba(0,0,0,0.6));
+}
+
+/* Keep hover effects functional */
+.noise-img:hover {
+  transform: scale(1.02);
+  filter: drop-shadow(0 20px 30px rgba(0,0,0,0.8));
+}
+
+/* Media query safety for very small devices */
+@media (max-width: 400px) {
+  .noise-img {
+    width: 95%;
+  }
+  .menu {
+    width: 95%;
+  }
+}

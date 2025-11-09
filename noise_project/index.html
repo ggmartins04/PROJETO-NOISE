@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NOISE</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- BG PARALLAX -->
+  <div class="bg-parallax" aria-hidden="true"></div>
+
+  <div class="container">
+    <header class="header">
+      <img src="assets/nois.png" alt="NOISE" class="noise-title" />
+
+      <div class="status">
+        <div class="status-line"><span class="sr-only">Bateria:</span> 99%</div>
+        <div class="status-line">VIBE: 0:20</div>
+        <div class="status-line">CURRENT DROP: “CYBER: PUNK RENEGADE”</div>
+      </div>
+
+      <!-- Painel de Status Superior Direito -->
+      <div class="status-panel" role="status" aria-label="Painel de status">
+        <div class="status-top">
+          <div class="battery" aria-label="Nível da bateria 99%">
+            <div class="bars">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <p class="battery-percent">99%</p>
+          </div>
+          <div class="vibe">
+            <i class="fas fa-volume-high icon-mini" aria-hidden="true"></i>
+            <p>VIBE: 0:20</p>
+          </div>
+        </div>
+        <div class="status-bottom">
+          <p>CURRENT DROP: “CYBER: PUNK RENEGADE”</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="main">
+      <div class="left">
+        <img src="assets/noise.png" alt="Noise" class="noise-img" />
+      </div>
+
+      <div class="right">
+        <nav class="menu" role="navigation" aria-label="Menu principal">
+          <button type="button" class="btn green">
+            <i class="fas fa-gamepad icon" aria-hidden="true"></i>
+            PERFIL JOGADOR
+          </button>
+
+          <button type="button" class="btn pink">
+            <i class="fas fa-gear icon" aria-hidden="true"></i>
+            CONFIGURAÇÕES
+          </button>
+
+          <button type="button" class="btn dark">
+            <i class="fas fa-cart-shopping icon" aria-hidden="true"></i>
+            NOISE SHOP
+          </button>
+
+          <button type="button" class="btn dark playlist">
+            <i class="fas fa-music icon" aria-hidden="true"></i>
+            PLAYLIST NOISE
+          </button>
+
+          <button type="button" class="btn dark">
+            <i class="fas fa-skull icon" aria-hidden="true"></i>
+            TAREFAS / MISSÕES
+          </button>
+
+          <button type="button" class="btn dark">
+            <i class="fas fa-comment icon" aria-hidden="true"></i>
+            CRÉDITOS
+          </button>
+        </nav>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <img src="assets/logo.png" alt="Logo NOISE" class="logo-img" />
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
